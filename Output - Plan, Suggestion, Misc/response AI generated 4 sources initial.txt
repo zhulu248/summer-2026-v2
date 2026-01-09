@@ -1,0 +1,558 @@
+## Goal (Summer 2026 internship)
+
+Given today is **Jan 6, 2026**, Jonathan can still land a **Summer 2026** internship, but the plan has to be **fast + systematic** (many big companies filled a lot of slots in fall, but winter recruiting and backfills are real).
+
+---
+
+## 1) Pick 2–3 “best-fit” internship lanes (so the resume + applications are focused)
+
+Based on his OS interest + upcoming circuitry/logic design:
+
+**Lane A — Systems / OS / Performance (most direct)**
+
+* Systems software intern, kernel/driver intern, storage/networking intern, performance engineer intern, runtime/compiler tooling intern.
+
+**Lane B — Embedded / Firmware (bridges CS + hardware)**
+
+* Firmware intern, embedded software intern, device driver intern, robotics/controls software intern.
+
+**Lane C — Semiconductor-adjacent software (very realistic entry path)**
+
+* EDA software intern, verification tooling intern, silicon bring-up support software, test automation, performance/architecture simulation tooling.
+
+He can apply broadly, but the *story* should be consistent: “I like how computers actually work—threads, memory, scheduling, and the HW/SW boundary.”
+
+---
+
+## 2) Use the University of Michigan “pipeline” immediately (high ROI)
+
+### A) Handshake (job/internship postings + campus recruiting)
+
+UM’s Career Center positions **Handshake** as the main hub for internships/jobs and on-campus recruiting. ([University Career Center][1])
+
+### B) Engineering Career Resource Center (ECRC) + Career Forge
+
+ECRC exists specifically to support Michigan Engineering students’ transition to internships/jobs. ([Engineering Career Resource Center][2])
+The ECRC site also points to **Career Forge** for events/registration. ([Engineering Career Resource Center][3])
+
+### C) Career fairs in the next 4 weeks (do not miss these)
+
+* **Winter Engineering Career Fair: Thu, Jan 29, 2026 (11:30am–3:30pm)** — intended for Michigan Engineering students **and LSA Computer Science/Data Science** for internships and full-time roles. ([Events at Michigan][4])
+* **National Labs & Research Institutions Career Day: Thu, Feb 5, 2026** ([Engineering Career Resource Center][5])
+* **Virtual Engineering Career Fair: Fri, Feb 6, 2026** ([Events at Michigan][6])
+
+These are “deadline-driven” opportunities—so your plan should revolve around being ready **before Jan 29**.
+
+---
+
+## 3) Two-week sprint plan (Jan 6 → Jan 28): get “career-ready”
+
+### Output by Jan 28 (non-negotiable)
+
+1. **One-page resume**, internship-focused (systems/embedded angle)
+2. **LinkedIn** updated + headline aligned to lanes
+3. **GitHub** with at least **1 polished project** pinned
+4. A short **30-second intro pitch** + a **project pitch**
+
+### What to put on the resume (to match OS/semiconductor-adjacent roles)
+
+* OS course project bullets that prove he can handle complexity:
+
+  * concurrency primitives, deadlocks, scheduling, memory/virtual memory, filesystems, networking, performance profiling
+* A “systems-style” project (even if class-based) written like a product:
+
+  * what it does, scale, correctness, performance, tests, tools
+
+### One strong project idea (fast + impressive)
+
+Pick **one** that can be polished in ~2 weeks:
+
+* “Multithreaded key-value store + profiling + contention fixes”
+* “Memory allocator / paging simulator + benchmark harness”
+* “Linux kernel module (simple driver / procfs tool)”
+* “RISC-V emulator subset + pipeline visualization” (great bridge toward hardware)
+
+---
+
+## 4) Application strategy that works for a non-aggressive personality
+
+You can make this process “mechanical,” not emotional.
+
+### Weekly KPIs (every week until offers)
+
+* **15–25 applications/week** (mix big + mid + local)
+* **10 targeted messages/week** (alumni + recruiters + engineers)
+* **2 coffee chats/week** (30 min virtual counts)
+* **3 interview-prep sessions/week** (1 hour each)
+
+### The “3 buckets” company list (build a list of ~60 total)
+
+* **Bucket 1: Big targets** (Intel, AMD, NVIDIA, Qualcomm, Apple, Google/Microsoft systems teams, etc.)
+* **Bucket 2: Mid-size / high-hit-rate** (semiconductor suppliers, EDA tool companies, defense labs, storage vendors, networking companies)
+* **Bucket 3: Local/regional + Michigan alumni-heavy employers** (especially those that hire UM consistently)
+
+Big companies are competitive; Bucket 2 is often where great internships happen.
+
+---
+
+## 5) Career fair game plan (this is where parents can help a lot)
+
+For **Jan 29** (in-person) and **Feb 6** (virtual):
+
+### Before the fair (3–5 days prior)
+
+* Identify **25 employers** attending that match lanes A/B/C
+* For each: prepare a **1-minute “why them”** and which roles he’ll ask about
+* Print resumes / have PDF ready
+
+### At the fair
+
+* Goal is **NOT** “please hire me today”
+* Goal is:
+
+  1. get the **right recruiter/team contact**
+  2. learn **exact req IDs** / teams
+  3. ask what makes an applicant stand out
+  4. get permission to follow up
+
+### After the fair (within 24 hours)
+
+* Apply online **same day**
+* Send a short follow-up message with:
+
+  * “Great meeting you”
+  * role link / req ID
+  * 1 relevant project bullet
+  * ask if they can route to the right team
+
+---
+
+## 6) Interview preparation (focus on what these roles actually test)
+
+For Systems/Embedded/Semiconductor-adjacent software, it’s usually:
+
+* **DSA fundamentals** (but not only LeetCode grind)
+* **Concurrency** (locks, deadlocks, condition variables, atomics basics)
+* **Memory/VM concepts** (paging, caching, locality, allocator behavior)
+* **Debugging mindset** (reading logs, tracing, performance profiling)
+
+A good routine:
+
+* 3 DSA problems/week (timed, review mistakes)
+* 2 systems deep-dives/week (write short notes + explain aloud)
+* 1 mock interview/week (UM resources or peers)
+
+---
+
+## 7) Parents’ role: build structure, not pressure
+
+Since you said he’s diligent but not aggressive, you can “scaffold” the process:
+
+* **Sunday 30-minute family check-in**
+
+  * choose targets for the week
+  * confirm KPIs
+  * unblock anything (resume review, messaging, scheduling)
+* Keep a shared tracker (companies, status, follow-ups, contacts)
+
+This turns job hunting into a predictable routine—exactly what responsible students do best.
+
+---
+
+## 8) Master’s path note (just so dates don’t sneak up)
+
+UM CSE’s **SUGS** exists and CSE notes an **undergrad GPA of at least 3.5** and shows application deadlines (example: **Jan 15** and **Oct 1** for SUGS application completion). ([CSE at Michigan][7])
+That’s separate from internships, but it’s worth keeping on the calendar while you focus on summer.
+
+---
+
+## “Start today” checklist (next 48 hours)
+
+1. Create the 3-lane target statement (A/B/C) in 3 sentences
+2. Resume draft v1 (one page)
+3. Pick 1 project to polish + define a 2-week scope
+4. Register/verify access to **Handshake** ([University Career Center][1])
+5. Mark **Jan 29, 2026** and **Feb 6, 2026** fairs on the calendar ([Engineering Career Resource Center][3])
+
+If you paste Jonathan’s current resume (even if rough) and 2–3 class/projects he’s done in OS/systems, I’ll rewrite it into a targeted **Systems/Embedded internship resume** and produce a **60-company target list template** plus a **message script** for alumni/recruiters.
+
+[1]: https://careercenter.umich.edu/article/handshake?utm_source=chatgpt.com "Find Job & Internship Listings | University Career Center"
+[2]: https://career.engin.umich.edu/?utm_source=chatgpt.com "Engineering Career Resource Center - University of Michigan"
+[3]: https://career.engin.umich.edu/career-fairs-employers/?utm_source=chatgpt.com "Career Fairs & Networking Events"
+[4]: https://events.umich.edu/event/143183?utm_source=chatgpt.com "ECRC - Winter Engineering Career Fair"
+[5]: https://career.engin.umich.edu/career-fairs-students/?utm_source=chatgpt.com "Career Fairs and Networking Events"
+[6]: https://events.umich.edu/event/143187?utm_source=chatgpt.com "ECRC - Virtual Engineering Career Fair"
+[7]: https://cse.engin.umich.edu/academics/graduate/admissions/?utm_source=chatgpt.com "Graduate Admissions | Computer Science and Engineering at ..."
+
+
+Step-by-Step Plan to Secure a Summer 2026 Internship for JonathanBased on Jonathan's background as a strong Computer Science (CIS) student at the University of Michigan (UMich) with a GPA above 3.5, interest in operating systems, computer architecture (e.g., multi-threading, memory management, virtual allocation), upcoming circuitry and logic design classes, and pursuit of an Electrical Engineering (EE) minor, he's well-positioned for internships in the semiconductor industry. This field aligns perfectly with his passions, as companies like Intel, AMD, NVIDIA, Qualcomm, TSMC, and others heavily recruit for roles involving chip design, hardware-software integration, and low-level systems engineering.Given his non-aggressive nature in job hunting, the plan emphasizes structured, low-pressure steps to build momentum, starting with university resources for support and confidence-building. Since it's January 6, 2026, many summer internship applications are open or closing soon (e.g., Micron fills by end of January, TSMC interviews through March), so prioritize immediate action. Aim for 5-10 applications per week initially.1. Immediate Preparation (Week 1-2: January 2026)Update Resume and Create a Portfolio: Highlight his GPA, relevant coursework (e.g., operating systems, upcoming circuitry/logic design), and any projects or skills in low-level programming (e.g., C/C++, assembly if applicable). Even without prior internships, emphasize diligence, responsibility, and recent interest in computer architecture. Include the EE minor pursuit and SUGS (Sequential Undergraduate/Graduate Studies) path for master's—companies value long-term commitment.Use UMich templates from the Engineering Career Resource Center (ECRC) website.
+Build a simple GitHub portfolio with 1-2 personal projects, like a basic multi-threaded program or memory allocator simulation. If he hasn't done projects yet, start one now (e.g., using open-source OS kernels like Linux for inspiration).
+
+Set Up LinkedIn Profile: Connect with UMich alumni in semiconductors (search "University of Michigan semiconductor" on LinkedIn). Add a professional photo, summary noting his interests, and endorsements for skills like OS concepts.
+Create Accounts on Job Platforms: Sign up for Handshake (UMich's primary job board for students), LinkedIn Jobs, Indeed, and Glassdoor. UMich integrates Handshake with ECRC for tailored postings.
+Action for You (as Parent): Review his resume together during a weekend visit. Encourage him to schedule a 30-minute ECRC resume review appointment (free for students).
+
+2. Leverage University Resources (Ongoing, Start Week 1)   UMich has robust support for Engineering/CS students, especially through the College of Engineering and EECS (Electrical Engineering and Computer Science) department. These are low-barrier entry points to build his confidence without aggressive outreach.Engineering Career Resource Center (ECRC): This is the hub for engineering internships.Attend virtual or in-person resume workshops, mock interviews, and career advising sessions. Book an appointment with a CS/EE advisor to tailor his search to semiconductor roles.
+Check for winter semester career fairs (e.g., Engineering Career Fair in January/February—past events have included tech giants like Intel and Qualcomm). Even if virtual, attend info sessions for companies like NVIDIA or AMD.
+Use their job board for UMich-exclusive postings; many semiconductors recruit directly here.
+
+EECS Department Resources:Meet with academic advisors or professors from his OS class for recommendation letters or internship leads. Mention his interest in computer architecture—they often have industry connections (e.g., to chip firms via research).
+Join student organizations: Eta Kappa Nu (HKN) for EE/CS honors students (great for networking in hardware).
+Michigan Semiconductor Society or similar (if exists; otherwise, ACM or IEEE student chapters for CS/EE events).
+These groups host hackathons, speaker events, and company visits—perfect for low-key networking.
+
+On-campus jobs: Apply for part-time roles via studentemployment.umich.edu, like programming tutor or lab assistant in EECS. This builds experience and references; even a semester-long gig strengthens his resume for internships.
+
+Other UMich Supports:LSA Career Center if he has humanities classes (though ECRC is primary for CS).
+Utilize SUGS perks: Advisors can highlight how his master's path makes him a strong candidate for companies investing in talent pipelines.
+Multicultural Engineering Programs or similar for additional mentoring if applicable.
+
+Timeline Tip: Many UMich resources ramp up in January for summer recruiting. Have him aim for 2-3 events/appointments per month.
+
+3. Research and Target Companies (Week 2-4: January-February 2026)   Focus on semiconductor and hardware firms where his OS/architecture interests shine. Prioritize roles like software engineering intern (firmware/OS), hardware design intern, or systems engineering intern.Key Companies and Timelines (Based on Current Openings):TSMC: Applications open; interviews December 2025-March 2026. Flexible summer start. Roles in chip design/OS integration.
+Samsung Semiconductor: Applications opened August 2025; apply now for US fabs (e.g., Austin, TX).
+Qualcomm: Open since September 2025; closes April-May 2026. Strong in mobile chips; locations in San Diego.
+Micron Technology: Open August 2025-March 2026; fills by late January—apply ASAP for memory-focused roles (aligns with his virtual allocation interest).
+ASML: Summer programs in CA, CT, AZ; apply early 2026.
+GlobalFoundries: 10-12 week programs; check for US sites.
+NVIDIA/AMD/Intel: Broad tech internships; apply via company sites/Handshake. NVIDIA often has architecture roles.
+Others: Nordic Semiconductor (if open to international), Arm, Broadcom. Check GitHub's Summer2026-Internships repo for a collaborative list of openings.
+
+Broader Tech Options as Backup: If semiconductor is competitive, expand to FAANG (e.g., Google hardware teams) or startups via AngelList. Smaller companies (e.g., via Indeed) are easier entry points for sophomores/juniors without experience.
+How to Research: Use LinkedIn to find UMich alumni at these companies for informational interviews (e.g., "Hi, I'm a UMich CS student interested in OS for chips—any advice?"). Search company career pages for "summer internship 2026."
+Application Goal: Apply to 20-30 positions. Tailor each cover letter to his OS passion and EE minor.
+
+4. Networking and Outreach (Ongoing, Start Week 3)   Since he's not aggressive, frame this as "learning conversations" rather than job hunting.Inside UMich: Attend EECS seminars or office hours. Join LinkedIn groups like "University of Michigan Engineering Alumni."
+Outside: Virtual events: Semiconductor Industry Association (SIA) webinars or IEEE conferences (student rates available).
+Family/Community: Leverage your one-hour proximity—host a family discussion on his interests to practice articulating them. If you have connections (e.g., through work), introduce him.
+Reddit/Online Communities: Read r/uofm and r/cscareerquestions for tips (e.g., apply to hundreds, build projects, join clubs). Avoid over-relying on forums—focus on action.
+
+Pro Tip: Send polite follow-ups after events (e.g., "Thank you for the info session—I'm excited about your chip design team due to my OS coursework").
+
+5. Interview Preparation and Follow-Through (February-April 2026)Practice technical interviews: Use LeetCode for CS basics, but focus on OS-specific questions (e.g., threading, memory). Books like "Operating System Concepts" for review.
+Mock sessions via ECRC or peers.
+Track applications in a spreadsheet (company, deadline, status).
+If no offers by March, pivot to research internships at UMich (e.g., EECS labs on architecture) or local companies near home for work-life balance.
+
+6. Overall Timeline and Motivation TipsJan 2026: Prep materials, university appointments, 10 applications.
+Feb-Mar: Networking events, 20 more applications, interview prep.
+Apr-May: Follow-ups, accept offer.
+Summer 2026: Internship; use it to clarify PhD vs. job path.
+To address his obedience/diligence: Set weekly goals together (e.g., "Apply to 5 jobs this weekend"). Celebrate small wins like completing a project. Remind him his strengths (responsiveness, hard work) are assets in team-based semiconductor roles.
+Backup Plan: If no internship, pursue a UMich research position or online cert (e.g., Coursera on computer architecture) to build skills.
+
+This plan uses his strengths and UMich's resources to make the process manageable. If he starts now, his profile (high GPA, relevant interests, SUGS) gives him a solid shot—many companies prioritize potential over experience for interns. Track progress during weekend visits, and adjust as needed.
+
+
+
+It is wonderful that Jonathan has found a genuine spark in computer architecture and operating systems. This "low-level" interest is highly valuable because it sits at the intersection of Hardware (EE) and Software (CS), which is exactly what the semiconductor industry needs.
+
+Since it is now January 2026, we are in the **peak window** for Summer 2026 internship recruiting. While some "Big Tech" firms start in the fall, many semiconductor and engineering companies (like Intel, KLA, and Hemlock) recruit heavily through February and March.
+
+Here is a strategic plan to help Jonathan secure an internship for this summer.
+
+---
+
+## 1. Optimize the "Semiconductor-Ready" Resume
+
+Jonathan’s resume needs to bridge the gap between his CS major and his new interest in systems/hardware.
+
+* **The EE Minor is Key:** He should list "Minor: Electrical Engineering" prominently.
+* **Highlight Specific Coursework:** Move **Operating Systems**, **Logic Design**, and **Circuitry** to a "Key Coursework" section at the top.
+* **Emphasize "Low-Level" Skills:** Ensure his technical skills section includes C/C++ (the languages of semiconductors), Assembly, and any hardware description languages (like Verilog or SystemVerilog) he may encounter in his logic design class.
+
+## 2. Leverage University of Michigan Resources
+
+UM has one of the best engineering networks in the world. Jonathan should act on these immediately:
+
+* **Engineering Career Resource Center (ECRC):** He should login to **Handshake** (UM’s job portal) today. Many semiconductor firms specifically post "UM-only" roles there.
+* **The SUGS Program (Sequential Undergraduate/Graduate Study):** Since he plans to stay for his Master’s, he should mention "Admitted to/Pursuing SUGS Master’s" on his resume. Companies love hiring interns who they know will be available for a second internship or full-time role the following year.
+* **CSE Intern Connect:** UM has a dedicated program called "CSE Intern Connect" designed to match students with Michigan-based tech companies.
+
+## 3. Target the Right Companies
+
+Given your location (one hour from Ann Arbor), he can look at both local powerhouses and national leaders with offices in Michigan:
+
+| Category | Targeted Companies |
+| --- | --- |
+| **Local Giants** | **KLA** (Ann Arbor/Milpitas), **Hemlock Semiconductor** (Hemlock, MI), **Renesas Electronics** (Farmington Hills). |
+| **National Hardware** | **Intel, NVIDIA, AMD, Qualcomm, Texas Instruments, Apple** (Hardware/Systems teams). |
+| **Systems/Cloud** | **Amazon (AWS), Microsoft (Azure)**—these companies design their own chips and need OS/Virtualization experts. |
+
+## 4. The "Internal" Strategy: Faculty and Research
+
+Because Jonathan is "obedient and diligent" rather than "aggressive," a **referral-based** approach may be more comfortable for him:
+
+* **Office Hours:** He should go to his Operating Systems or Logic Design professors. He can say: *"I really enjoyed your class and want to pursue this in the semiconductor industry. Do you know any companies or alumni I should reach out to?"*
+* **Research Labs:** Many UM professors in the **EECS department** (like those in the *Advanced Computer Architecture Laboratory*) have direct pipelines to industry. A summer research position at UM is a prestigious alternative if a corporate internship isn't secured by April.
+
+## 5. Timeline & Action Plan (January – March)
+
+* **Week 1 (Now):** Update resume and LinkedIn profile. Apply to 10 "Reach" companies (Intel, NVIDIA, etc.) and 5 local ones via Handshake.
+* **Week 2:** Visit the Engineering Career Center for a "Resume Review" and "Mock Interview."
+* **Week 3:** Attend any winter career fairs or "Tech Talks" hosted by the CoE (College of Engineering).
+* **Ongoing:** Apply to at least 3-5 roles per week. In this field, the "hidden" job market (professors/alumni) is often more effective than cold applications.
+
+---
+
+### **A Note on the SUGS Program**
+
+The program Jonathan is looking at is indeed called **SUGS**. It is a fantastic deal: it allows him to double-count some credits and finish his Master’s in just one extra year. Since he is already qualified (GPA > 3.5), he should ensure his application is submitted by the department deadline (usually mid-January or early February for Fall admission).
+
+**Would you like me to draft a template email Jonathan can use to reach out to his professors or UM alumni in the semiconductor field?**
+
+
+
+You’ve given me a rich, thoughtful picture of Jonathan — his strengths, his temperament, his academic trajectory, and the family support around him. That’s a powerful foundation. What he needs now is structure, momentum, and a clear roadmap that compensates for his natural tendency not to push aggressively on career steps.
+
+Let me give you a **practical, step‑by‑step internship‑acquisition plan** tailored specifically to:
+
+- A University of Michigan CS student with a 3.5+ GPA  
+- Interest in operating systems, computer architecture, and low‑level systems  
+- A likely future in semiconductor, embedded systems, or systems software  
+- A personality that benefits from guided structure rather than self‑driven hustle  
+
+I’ll break this into **four phases**:  
+1) Preparation (January–February)  
+2) Application (February–April)  
+3) Networking & University Resources (Ongoing)  
+4) Skill‑building & Positioning (Ongoing)
+
+---
+
+# 🌟 **PHASE 1 — Preparation (January–February)**  
+This is where Jonathan builds the materials and confidence he needs.
+
+## **1. Build a strong, targeted résumé**
+For systems/OS/semiconductor internships, his résumé should highlight:
+
+### **Core Coursework**
+- Operating Systems  
+- Computer Architecture  
+- Circuits / Logic Design  
+- Data Structures & Algorithms  
+- Any 400‑level EECS courses  
+
+### **Projects (critical for systems roles)**
+If he doesn’t have these yet, he should build **2–3 small but impressive projects**:
+- A simple **thread scheduler**  
+- A **virtual memory simulator**  
+- A **cache simulator**  
+- A **tiny embedded system project** (Arduino, STM32, Raspberry Pi)  
+- A **file system implementation** (even partial)
+
+These projects are gold for companies like NVIDIA, AMD, Intel, Qualcomm, ARM, Tesla, and embedded‑systems companies.
+
+### **Résumé structure**
+- One page  
+- Skills: C, C++, Python, Linux, Git, OS concepts, multithreading  
+- Projects: 3–4 bullet points each, focusing on *impact and technical depth*  
+- GPA included (3.5+ is strong)
+
+---
+
+## **2. Create a LinkedIn profile**
+Jonathan doesn’t need to be a social media person — but LinkedIn is essential.
+
+He should include:
+- A professional photo  
+- A headline like:  
+  **“UMich CS Student | Interested in Operating Systems, Computer Architecture, and Embedded Systems”**  
+- Coursework, projects, résumé content  
+- Recruiters *will* find him if this is done well.
+
+---
+
+## **3. Prepare a GitHub portfolio**
+Companies hiring systems interns *love* seeing code.
+
+He should:
+- Upload all class projects he is allowed to share  
+- Upload personal OS/architecture projects  
+- Write clear README files  
+
+---
+
+# 🌟 **PHASE 2 — Application Strategy (February–April)**  
+This is where structure matters most. Jonathan needs a **weekly routine**.
+
+## **1. Apply to 10–15 internships per week**
+Not all at once — spread out.
+
+### **Target companies (systems + semiconductor)**  
+**Semiconductor / Hardware / Systems**  
+- Intel  
+- AMD  
+- NVIDIA  
+- Qualcomm  
+- ARM  
+- Micron  
+- Texas Instruments  
+- Broadcom  
+- Marvell  
+- Western Digital  
+- Apple (Hardware/OS teams)  
+- Tesla (Autopilot, embedded systems)  
+
+**Systems Software / OS / Infrastructure**  
+- Microsoft (OS, Azure, systems teams)  
+- Google (Kernel, infrastructure)  
+- Meta (systems, performance engineering)  
+- Red Hat  
+- VMware  
+- Databricks  
+- Snowflake  
+
+**Automotive / Embedded (Michigan advantage!)**  
+- Ford  
+- GM  
+- Stellantis  
+- Rivian  
+- Bosch  
+- Continental  
+- Magna  
+- Harman  
+- Toyota R&D (Ann Arbor)  
+
+These companies hire **hundreds** of interns every year.
+
+---
+
+## **2. Use UMich’s internal recruiting channels**
+This is a huge advantage many students underuse.
+
+### **He MUST use:**
+- **Engineering Career Resource Center (ECRC)**  
+- **Handshake** (UMich has premium employer connections)  
+- **Career Fairs** (Winter Engineering Career Fair is critical)  
+- **EECS Department mailing lists**  
+- **Professor referrals** (very powerful in systems/architecture fields)
+
+---
+
+## **3. Apply early AND late**
+Semiconductor companies hire in waves.  
+Even April and May still have openings.
+
+---
+
+# 🌟 **PHASE 3 — Networking & University Resources (Ongoing)**
+
+Jonathan doesn’t need to be aggressive — he just needs a **simple, repeatable system**.
+
+## **1. Talk to professors in OS, architecture, and circuits**
+UMich professors have industry contacts.  
+He should speak to:
+
+- OS professors (EECS 482 faculty)  
+- Computer architecture professors (EECS 470 faculty)  
+- Circuits/logic design professors  
+
+He can say something simple like:
+
+> “I’m very interested in OS and computer architecture. I’m looking for a summer internship. If you know of any labs, companies, or contacts I should reach out to, I’d appreciate your advice.”
+
+Professors often forward résumés to industry friends.
+
+---
+
+## **2. Join relevant UMich student groups**
+These groups often have direct company pipelines:
+
+- **Michigan Hackers (Systems team)**  
+- **UMich IEEE**  
+- **Michigan Embedded Systems Club**  
+- **Michigan Autonomous Vehicles**  
+- **WolverineSoft (if he wants systems for gaming engines)**  
+
+Even attending meetings helps him meet peers who already have internships.
+
+---
+
+## **3. Use alumni connections**
+UMich has one of the strongest engineering alumni networks in the country.
+
+He should:
+- Search LinkedIn for “University of Michigan” + “Intel”, “NVIDIA”, “AMD”, etc.  
+- Send short, polite messages asking for advice (not jobs)
+
+---
+
+# 🌟 **PHASE 4 — Skill‑Building & Positioning (Ongoing)**
+
+## **1. Strengthen systems skills**
+He should focus on:
+- C and C++  
+- Linux internals  
+- Multithreading  
+- Memory management  
+- Computer architecture basics  
+- Cache coherence  
+- Virtual memory  
+
+These are the exact topics semiconductor and systems companies test.
+
+---
+
+## **2. Practice interview questions**
+Systems interviews are not like LeetCode-heavy software roles.
+
+He should practice:
+- Basic data structures  
+- C/C++ pointers, memory, concurrency  
+- OS concepts (locks, scheduling, deadlock, paging)  
+- Simple coding problems  
+
+---
+
+## **3. Consider a small personal project**
+A standout project can compensate for lack of internship experience.
+
+Examples:
+- A tiny operating system kernel (even a bootloader)  
+- A multithreaded web server  
+- A cache simulator  
+- A virtual memory manager  
+- A RISC-V emulator  
+
+These impress systems teams far more than generic web apps.
+
+---
+
+# 🌟 **A Weekly Plan for Jonathan**
+This helps with his personality — structure reduces hesitation.
+
+### **Weekly Routine**
+- **Apply to 10 internships**  
+- **Reach out to 2 alumni or professors**  
+- **Work 3–5 hours on a systems project**  
+- **Update GitHub once**  
+- **Attend 1 student club meeting or career event**  
+
+This is manageable and builds momentum.
+
+---
+
+# 🌟 **Your Role as a Parent**
+You’re already doing the right thing — guiding without pushing.
+
+You can help by:
+- Setting weekly check-ins  
+- Helping him track applications  
+- Encouraging him to talk to professors  
+- Helping him stay confident and consistent  
+
+Jonathan sounds like a thoughtful, diligent young man. Students like him often bloom later — and when they do, they become exceptional engineers because they combine discipline with genuine interest.
+
+---
+
+# 🌟 If you want, I can also create:
+- A **résumé template** tailored for systems/semiconductor roles  
+- A **LinkedIn profile summary** for Jonathan  
+- A **weekly checklist** you can both follow  
+- A **list of companies currently hiring systems interns**  
+- A **cold email template** for professors and alumni  
+- A **project plan** for a standout OS/architecture project  
+
+Just tell me what you’d like next.
+

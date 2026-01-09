@@ -1,0 +1,51 @@
+Note: Please modify to add info or correct wrong info.
+
+(CPU class)
+
+What does it do? 
+
+- Initializes the vector interrrupt table. Any time a user thread is interrupted, 
+  the vector interrupt table is searched and the cpu's PC will jump to the right function in the 
+  kernel code. Note to self (we are only initializing the interrupt table). How this is done is 
+  an abstractiong (not part of program) 
+
+- Calls set_context using the 
+
+Functions To Implement in CPU Class:
+
+- cpu::cpu (initializes the vector interrupt table)
+
+Further Questions on CPU class:
+
+- How does the cpu begin running a new thread?
+
+
+
+(Thread class)
+
+What does it do?
+
+- Initializes a thread by saving the PC, stack pointer, u_context, stack in a TCB. 
+  Destroys this TCB after the thread has finished running. (I think this is where RAII is used?)
+  The TCB should store the status of the thread "Sleep", "Ready", "Running" 
+
+- Not sure how join() works?
+
+Functions To Implement in Thread Class:
+
+- thread()
+- ~thread()
+- join()
+
+
+
+(Scheduler)
+
+What does it do?
+
+- First
+
+CPU and threads 
+
+
+

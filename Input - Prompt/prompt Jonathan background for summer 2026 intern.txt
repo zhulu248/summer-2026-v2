@@ -1,0 +1,27 @@
+I’m starting a project to help my son, Jonathan, secure a **summer internship** (Summer 2026). Please use the background below to guide your future advice.
+
+**Background**
+
+* Jonathan is a **4th-year undergraduate** at the **University of Michigan, Ann Arbor**, studying **Computer Information Science (CIS)**. His **GPA is above 3.5** (likely higher).
+* He is **diligent, responsible, responsive, and dependable**, but he has not been very **aggressive or ambitious** in job searching. He missed the opportunity to secure a summer internship last year, and we want to avoid that this year.
+* His academic and personal interests have recently become clearer: after taking an **Operating Systems** class last semester, he became genuinely interested in **how computers work internally**, especially:
+
+  * multithreading / concurrency
+  * memory management and virtual memory
+  * resource allocation and OS-level mechanisms that make programs run
+* He plans to take **circuitry** and **logic design** classes next, and we are considering extending his time at UM by **at least one additional semester (possibly one year)**.
+* He is close to completing an **Electrical Engineering minor** and needs **one additional 400-level EE class** to finish the minor (we have verified this).
+* He has essentially finished the major requirements for CIS, except for remaining **humanities/communication** requirements.
+
+**Graduate school plan**
+
+* Jonathan plans to stay at the University of Michigan for a **Master’s degree** through the UM internal pathway for qualified undergraduates (I may be mixing up the name—possibly **SUGS** or a similar program). My understanding is that, with a GPA above 3.5, he can transition into the Master’s program with a simplified process (e.g., less reliance on GRE or external-style admissions steps).
+
+**Family context**
+
+* We live about **one hour from Ann Arbor**, and Jonathan can come home on weekends. We have a close family relationship, and I’m actively supporting his planning.
+
+**What I want help with**
+
+* Please design a structured plan to help us **collect and use all relevant resources** (inside UM and outside the university) to maximize the chance that Jonathan secures a **Summer 2026 internship**.
+* I believe his interests may align with **systems/software close to hardware** and potentially the **semiconductor industry** (computer architecture, OS/hardware interaction, chip-related tooling, etc.), but I’m open to other closely related internship directions if they fit his strengths and interests.

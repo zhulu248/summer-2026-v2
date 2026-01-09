@@ -1,0 +1,4 @@
+C
+1
+//This dict has the same start and end word
+snow&

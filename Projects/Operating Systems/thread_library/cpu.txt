@@ -1,0 +1,131 @@
+// Code for cpu class
+
+#include "cpu.h"
+#include "thread.h"
+#include <queue>
+#include <memory>
+#include <iostream>
+#include <cassert>
+
+// data structure to keep track of multiple cpus? this way we can know when we create a thread whether we can run it
+// a set of running and not running cpus? a queue?
+
+// Global ready queue shared by all cpu(s) 
+// (Whenever this is being modified have guard on)
+std::queue<std::shared_ptr<TCB>> ready_queue;
+
+// Global sleeping cpu queue shared by all cpu(s) 
+// (Whenever this is being modified have guard on)
+std::queue<cpu*> sleeping_cpus;
+
+// Global thread counter used to create distinct threads 
+// (Whenever this is being modified have guard on)
+int thread_count = 0;
+
+// Disables interrupts when an interrupts object is created.
+interrupts::interrupts(){
+  cpu::interrupt_disable();
+}
+
+// Enables interrupts when an interrupts object goes out of scope.
+interrupts::~interrupts(){
+  cpu::interrupt_enable();
+}
+
+// Handles timer interrupts.
+// Puts the interrupted thread on the ready queue and runs the first ready thread.
+void handle_timed_interrupts(){
+
+  // Disable interrupts at beginning, enable when function goes out of scope.
+  interrupts interrupt;
+  ready_queue.push(cpu::self()->running_thread);
+  swap_next();
+
+}
+
+void handle_inter_processor_interrupts(){
+
+  // Disable interrupts at beginning, enable when function goes out of scope.
+  interrupts interrupt;
+
+  // Run the next ready thread, otherwise put the cpu back to sleep.
+  if(!ready_queue.empty()){
+    set_next();
+  } else {
+    cpu::interrupt_enable_suspend();
+  }
+}
+
+
+void initialize_thread(){
+
+  // Enable interrupts before running user code.
+  cpu::interrupt_enable();
+
+  // Run user code.
+  cpu::self()->running_thread->func(cpu::self()->running_thread->arg);
+
+  // Disable interrupts after running user code.
+  cpu::interrupt_disable();
+
+  // This thread's stream of execution is "dead".
+  cpu::self()->running_thread->is_alive = false;
+
+  // Free all the threads waiting for this thread to join.
+  while(!cpu::self()->running_thread->waiting_on_completion.empty()){
+    ready_queue.push(cpu::self()->running_thread->waiting_on_completion.front());
+    cpu::self()->running_thread->waiting_on_completion.pop();
+  }
+
+  // Run the next ready thread, otherwise put the cpu to sleep.
+  if(!ready_queue.empty()){
+    set_next();
+  }
+  else{
+    cpu::interrupt_enable_suspend();
+  }
+
+}
+
+// Always call with guard on and interrupts disabled.
+// Swaps to the next ready thread.
+// cpu::self()->old prevents the information of the previous thread from going out of scope.
+void swap_next(){
+  cpu::self()->old = cpu::self()->running_thread;
+  cpu::self()->running_thread = ready_queue.front();
+  ready_queue.pop();
+  swapcontext(cpu::self()->old->ucp.get(), cpu::self()->running_thread->ucp.get());
+}
+
+// Always call with guard on and interrupts disabled.
+// Sets context for the next ready thread.
+// cpu::self()->old prevents the information of the previous thread from going out of scope.
+void set_next(){
+    cpu::self()->old = cpu::self()->running_thread;
+    cpu::self()->running_thread = ready_queue.front();
+    ready_queue.pop();
+    setcontext(cpu::self()->running_thread->ucp.get());
+}
+
+
+cpu::cpu(thread_startfunc_t func, uintptr_t arg){
+
+  // Create a ptr to the cpu object being constructed
+  my_cpu_ptr = this;
+
+  // Handle timed interrupts.
+  cpu::interrupt_vector_table[cpu::TIMER] = static_cast<void (*)()>(handle_timed_interrupts);
+
+  // Check to see if this cpu was passed a valid function.
+  // Creates the initial "parent" thread if func is valid.
+  // If func not valid, put my_cpu_ptr into the sleep queue and call cpu::interrupt_enable_suspend
+  if(func != nullptr){
+    thread parent(func, arg);
+  } else {
+    sleeping_cpus.push(my_cpu_ptr);
+    cpu::interrupt_enable_suspend();
+  }
+
+}
+
+

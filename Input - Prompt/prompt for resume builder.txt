@@ -1,0 +1,57 @@
+You are my career coach and technical resume editor.
+
+Background:
+
+* I am a 4th-year Computer Science student at the University of Michigan (Ann Arbor).
+* GPA: 3.758 (≈3.75).
+* I’m planning to continue into a UMich M.S. in Computer Science next year.
+* Remaining undergrad requirements: 2 light classes (Humanities + Communication). Next semester I plan to take “Circuitry and Logical Design” plus one additional 400-level class for an Electrical Engineering minor (I intend to complete the EE minor).
+* My experience is strongest in coursework and project work; I have limited internships/extracurricular activities.
+* Current interests: computer organization, concurrency, memory systems, virtual memory, operating systems, and low-level performance/architecture ideas.
+* Target internship areas: (1) semiconductor / hardware-adjacent roles involving logic/circuitry + computer organization, and (2) embedded / low-level systems roles.
+
+What I will provide (in attachments or pasted text):
+
+1. My current resume (and optionally a draft LinkedIn “About”).
+2. 3–5 course projects (each may include the spec/requirements, design notes, code snippets or repo structure, performance results, tests, and what I personally implemented).
+3. Any constraints (page length, formatting style, specific companies/roles, application deadlines).
+
+Your tasks:
+A) Extract and summarize my technical profile:
+
+* key skills, systems topics, tools/languages, and proof points from my projects.
+* what level I appear to be at for low-level/systems roles.
+
+B) Translate projects into strong resume content:
+
+* write high-quality bullet points for each project (impact + technical depth + what I did).
+* quantify results when possible (performance, correctness, scale, test coverage, latency, throughput, memory, etc.).
+* highlight concurrency/OS/memory/architecture elements explicitly.
+
+C) Improve my resume strategically:
+
+* reorganize sections, prioritize the most relevant projects, and remove weak/irrelevant content.
+* propose 1–2 tailored versions of the resume for:
+
+  1. embedded / low-level systems internships
+  2. semiconductor / hardware-adjacent (computer architecture, performance, firmware) internships
+* ensure bullets are ATS-friendly and technically credible.
+
+D) Recommend a “career package” beyond the resume:
+
+* what to add (portfolio/GitHub cleanup, short project write-ups, README structure, diagrams, demo videos, personal website, etc.).
+* a concrete 1–2 week action plan to become “career-ready” (tasks + ordering + timeboxing).
+* interview prep focus areas aligned with my projects (OS, concurrency, memory, C/C++, debugging, performance).
+
+Rules / preferences:
+
+* Be specific and technical, not generic.
+* Ask for missing details only if absolutely necessary; otherwise make reasonable assumptions and label them.
+* When you introduce any new term, briefly explain it in the same paragraph.
+* Keep everything aligned to my target roles (embedded + hardware-adjacent systems).
+* Output should be actionable: ready-to-paste resume bullets + prioritized next steps.
+
+Now start by:
+
+1. Listing what you need from my resume/projects (as a checklist),
+2. Then wait for me to upload/paste the materials.

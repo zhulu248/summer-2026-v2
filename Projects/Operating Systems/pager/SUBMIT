@@ -1,0 +1,14 @@
+# list the files you want to submit
+pager.cpp
+test_mix_multiple_files_same_address.4.cpp
+test_mix_one_file_same_address.4.cpp
+test_basic.4.cpp
+test_basic_file.4.cpp
+test_swap_same_address.4.cpp
+test_swap_fork_parent_changes.4.cpp
+test_file_fork_child_changes.4.cpp
+test_file_fork_parent_changes.4.cpp
+test_file_multiple_states.4.cpp
+test_one_file_one_address.4.cpp
+test_one_file_same_address.4.cpp
+test_multiple_files_same_address.4.cpp

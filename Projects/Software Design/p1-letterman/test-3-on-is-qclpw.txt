@@ -1,0 +1,17 @@
+C
+14
+//This is a complex dict with begin word (on) and end word (is)
+no&
+one
+[cltn]one
+line
+fine
+fin
+tin
+in
+si!
+if?
+riff
+ra!ff
+arf
+barf!

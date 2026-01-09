@@ -1,0 +1,15 @@
+S
+12
+//This is a simple dict with begin word (talk) and end word (to)
+tractor
+talk
+stalk
+stack
+stank
+tank
+tan
+tao
+toa
+too
+to
+scarier

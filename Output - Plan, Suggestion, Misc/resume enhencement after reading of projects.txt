@@ -1,0 +1,145 @@
+I’m clear — and I went through the zips + your current resume.
+
+## What you already have (and it’s strong for systems)
+
+Your resume already signals “systems-ready”: C/C++ systems programming, concurrency, memory, networking, plus solid ML work. 
+Your project list (thread library, network file server, pager) is exactly the kind of “low-level proof” recruiters want for embedded / OS / infrastructure roles. 
+
+Below are **resume-grade bullets** rewritten to be (1) technically specific, (2) keyword-rich for ATS, and (3) framed around impact + correctness/performance.
+
+---
+
+# Strong resume bullets (by project area)
+
+## Operating Systems — User-Level Thread Library (C++ / ucontext)
+
+Use 3 bullets max on the resume (pick the best 2–3):
+
+* Built a **preemptive user-level thread library** in C++ using **ucontext** (TCBs + per-thread stacks), implementing thread lifecycle (create/yield/join) and a ready-queue scheduler.
+* Implemented **synchronization primitives** (mutex + condition variable) using **wait queues** and **interrupt-disable critical sections** (RAII-style guard) to ensure atomic scheduling/synchronization behavior under timer preemption.
+* Added **multi-CPU support** in the simulated environment (sleep/wake of CPUs, global guard/locking discipline) and validated correctness via stress tests and adversarial interleavings (wake/suspend, join chains, CV edge cases).
+
+**Why these bullets work:** they explicitly say *preemptive*, *ucontext*, *RAII guard / interrupts*, *CV/mutex*, and *multi-CPU*, which are very “systems internship” keywords.
+
+---
+
+## Operating Systems — Virtual Memory Pager (C++ / demand paging)
+
+Again, keep 2–3 bullets:
+
+* Implemented a **virtual memory pager** supporting **swap-backed and file-backed mappings**, including page table updates on `vm_fault` and process switching (`vm_switch`) with per-process address-space tracking.
+* Built **copy-on-write (COW)** semantics to reduce memory overhead and disk I/O, correctly handling shared pages and write faults (dirty/reference tracking).
+* Designed a **clock (second-chance) eviction policy** and wrote back dirty pages to swap/file as needed; maintained metadata for referenced/dirty states and sharing across processes; verified with a broad suite of paging/swap corner-case tests.
+
+This makes you look like someone who can discuss: COW, demand paging, page faults, replacement policy, and correctness — all very interviewable.
+
+---
+
+## Operating Systems — Concurrent Network File Server (C++ / TCP)
+
+Pick 2–3 bullets:
+
+* Implemented a **concurrent network file server over TCP sockets**, handling multi-client workloads with correct filesystem semantics for create/read/write/delete operations.
+* Designed a **deadlock-resistant locking strategy** with per-inode/per-disk-block **read–write locks (shared_mutex)** plus lock-protected global metadata (free-block management), using lock ordering / coupling to safely traverse directory paths under concurrency.
+* Ensured correctness under concurrent operations via multi-client tests (contention, long pathnames, and mixed read/write workloads), focusing on race-free metadata updates and crash-safe block allocation discipline.
+
+This moves your bullet from “I built a file server” to “I built a concurrent FS with correct locking.”
+
+---
+
+## Databases — Grace Hash Join (C++)
+
+This is a great “systems-adjacent” project because it screams memory/I/O constraints.
+
+* Implemented **Grace Hash Join** with explicit **partition + probe** phases under a fixed memory budget (pages-in-memory constraint), flushing partition pages to disk and producing joined output pages.
+* Optimized probe by **choosing the smaller side per partition as the build relation**, building an in-memory hash table across `M-2` pages and probing with the larger relation to reduce I/O and improve performance.
+* Implemented output buffering and controlled flush-to-disk behavior for join results, ensuring correctness across variable bucket sizes and spill conditions.
+
+---
+
+## Machine Learning — ICU Mortality Prediction (Python / scikit-learn)
+
+You already have strong detail here; tighten it into 2 bullets:
+
+* Built an end-to-end ML pipeline for **48-hour ICU mortality prediction**, engineering time-series summary features (two 24-hour windows) plus categorical one-hot features; handled missingness with **KNN imputation (k=40)** and Min–Max scaling. 
+* Tuned **regularized logistic regression (L1/L2)** with **class-weighted loss** via stratified cross-validation, optimizing for AUROC/F1/Average Precision on imbalanced data. 
+
+---
+
+## Machine Learning — CNN / Transfer Learning / ViT (PyTorch)
+
+Also very strong; keep 2 bullets:
+
+* Built and tuned a PyTorch image classifier (CNN + transfer learning + ViT experiments), implementing training/validation pipelines with early stopping and controlled architecture ablations; explicitly prevented data leakage by using train-split normalization stats. 
+* Diagnosed **shortcut learning / dataset bias** via train–val–test gaps and improved generalization with transfer learning + regularization, raising test AUROC from **0.684 → 0.883** (+0.199). 
+
+---
+
+## Software Design — Data Structures (C++ templates)
+
+This is useful as “CS fundamentals + C++ competence.” Pick just 1–2 bullets max, because you already have many systems projects.
+
+* Implemented multiple priority queue backends in C++ (e.g., pairing heap, binary heap), including efficient meld/update operations and correct memory management (copy/destructor invariants) under heavy randomized tests.
+* Built algorithmic tooling (graph / search style projects) emphasizing correctness, asymptotic efficiency, and clean C++ interfaces (templates, comparators, encapsulation).
+
+(If you want, I can rewrite these bullets *after* you tell me which specific SD project(s) you want to feature.)
+
+---
+
+# One issue: your “Computer Organization” zip didn’t include source code
+
+That zip mostly contains compiled artifacts/spec/test inputs (e.g., an `assembler` binary and `.mc/.as` spec files), but I didn’t see the actual `.c/.cpp` sources. That means I **can’t fairly assess or bullet-proof** what you implemented there (pipeline stages, forwarding, cache policies, branch prediction, etc.) without the source.
+
+What you should do for portfolio/resume quality:
+
+* Re-zip that project with: source, a short README, and 1–2 screenshots of sample runs / correctness outputs.
+
+Once you do, I can turn it into *very strong* architecture-style bullets (assembler/simulator/cache) — those are highly valuable for semiconductor / embedded roles.
+
+---
+
+# Strengths vs. gaps (for summer 2026 systems/embedded internships)
+
+### Your strengths
+
+* **Real OS-shaped projects**: threads + VM + file server are “proof projects” that map directly to systems internships. 
+* **You can talk correctness** (race conditions, deadlocks, COW semantics, eviction policy, invariants).
+* You already have **quantified ML results**, which is rare for student resumes. 
+
+### Gaps to fix (fast)
+
+* **Resume positioning mismatch**: your SUMMARY currently leads with “software design and machine learning,”  but your best differentiator for your target path is **systems + low-level performance**. This is a simple rewrite and re-ordering fix.
+* **Proof-of-work packaging**: recruiters love projects, but they love *projects with a clean repo + README + diagram + tests/benchmarks* more. Right now, your materials are “course submission shaped,” not “portfolio shaped.”
+
+---
+
+# How to upgrade your “career package” (without inventing new projects)
+
+## 1) Make 3 repos recruiter-ready (Thread / Pager / File Server)
+
+For each repo, add:
+
+* **README** with: What you built, API/features, design decisions, concurrency model, limitations.
+* A **1-page diagram** (scheduler state machine / VM state / lock ordering).
+* A **“How to run tests”** section + a “Known tricky cases” section.
+
+## 2) Add a one-page “Systems Portfolio” PDF
+
+One page, 3 blocks:
+
+* Thread library: preemption + CV/mutex + multi-CPU notes
+* Pager: COW + clock eviction + file-backed sharing
+* File server: TCP + locking strategy + deadlock avoidance
+
+You attach this as an optional link on the resume (or in applications that allow extra materials).
+
+---
+
+# Two quick resume fixes you should do immediately
+
+1. **Education date**: your resume says “May 2027”  but your message says you’re a 4th-year finishing soon and planning an M.S. next year. That date mismatch will confuse recruiters and can get you filtered out.
+2. Spelling: “Discreet Mathematics” should be **Discrete Mathematics**. 
+
+---
+
+If you want to proceed one project at a time (which is totally fine), I recommend we start with **OS Pager** first (it’s the most “semiconductor/embedded adjacent”), then **Thread Library**, then **File Server**.

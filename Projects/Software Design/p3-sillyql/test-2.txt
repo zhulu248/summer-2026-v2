@@ -1,0 +1,68 @@
+CREATE person1 4 int double string bool age height name happy
+GENERATE FOR person1 hash INDEX ON height
+GENERATE FOR person1 hash INDEX ON weight
+INSERT INTO person1 10 ROWS
+10 10.5 Bob true
+11 17.2 Frank false
+11 9.5 Jane true
+12 19.5 Jay false
+13 61.7 Lisa true
+19 17.1 Jaden false
+20 18.3 Smith true
+75 92.0 Gina true
+83 38.2 Jordan false
+11 93.2 Frank false
+PRINT FROM person1 2 age height ALL
+PRINT FROM person1 2 name happy WHERE name = Frank
+PRINT FROM person1 2 name happy WHERE name = Jake
+PRINT FROM person1 2 age happy WHERE height < 30.0
+PRINT FROM person1 2 age happy WHERE height > 30.0
+PRINT FROM person1 2 age happy WHERE height = 30.0
+PRINT FROM person1 2 age happy WHERE what = 30.0
+PRINT FROM person1 2 age happy WHERE age > 13
+INSERT INTO person1 10 ROWS
+10 10.5 Bob true
+11 17.2 Frank false
+11 9.5 Jane true
+12 19.5 Jay false
+13 61.7 Lisa true
+19 17.1 Jaden false
+20 18.3 Smith true
+75 92.0 Gina true
+83 38.2 Jordan false
+11 93.2 Frank false
+DELETE FROM person1 WHERE name > ZAY 
+CREATE person2 4 int double string bool age height name happy
+INSERT INTO person2 10 ROWS
+10 10.5 Bob true
+11 17.2 Frank false
+11 9.5 Jane true
+12 19.5 Jay false
+13 61.7 Lisa true
+19 17.1 Jaden false
+20 18.3 Smith true
+75 92.0 Gina true
+83 38.2 Jordan false
+11 93.2 Frank false
+JOIN person2 AND person1 WHERE height = height AND PRINT 4 age 1 height 2 name 1 happy 2
+GENERATE FOR person2 hash INDEX ON age
+JOIN person2 AND person1 WHERE age = age AND PRINT 4 age 1 height 2 name 1 happy 2
+GENERATE FOR person2 bst INDEX ON name
+INSERT INTO person2 10 ROWS
+10 10.5 Bob true
+11 17.2 Frank false
+11 9.5 Jane true
+12 19.5 Jay false
+13 61.7 Lisa true
+19 17.1 Jaden false
+20 18.3 Smith true
+75 92.0 Gina true
+83 38.2 Jordan false
+11 93.2 Frank false
+DELETE FROM person2 WHERE name = Smith
+DELETE FROM person2 WHERE age > 20
+JOIN person1 AND person2 WHERE name = name AND PRINT 4 age 1 height 2 name 1 happy 2
+JOIN person1 AND person2 WHERE age = age AND PRINT 4 age 1 height 2 name 1 happy 2
+REMOVE person1
+#comment_ignore
+QUIT
